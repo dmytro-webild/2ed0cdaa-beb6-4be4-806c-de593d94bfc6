@@ -1,7 +1,8 @@
 import { Phone, MessageCircle, MapPin, Sparkles, ShieldCheck, Heart, Building, Crown } from "lucide-react";
-import { AUTHENTIC_IMAGES } from "@/utils/authenticMedia";
 
 export default function AboutPage() {
+  const authenticImage = "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795877582237-bomk2m9t.jpg";
+
   return (
     <div className="bg-[#FAF7F2] text-[#2A1E17] py-16 px-4">
       <div className="max-w-7xl mx-auto space-y-16">
@@ -24,8 +25,8 @@ export default function AboutPage() {
           <div className="lg:col-span-5 relative">
             <div className="rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
               <img
-                src={AUTHENTIC_IMAGES[4].src}
-                alt="Shamim Palace Banquet Exterior & Venue Entrance"
+                src={authenticImage}
+                alt="Shamim Palace Banquet Decor"
                 className="w-full h-[450px] object-cover"
               />
             </div>
@@ -85,31 +86,13 @@ export default function AboutPage() {
           </div>
         </div>
 
-        {/* Multi-Photo Grid */}
-        <div className="pt-8 space-y-6">
-          <h3 className="font-serif text-2xl font-bold text-[#2A1E17] text-center">
-            Original Photographs of Shamim Palace Banquet
-          </h3>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
-            <div className="rounded-2xl overflow-hidden shadow-lg border border-[#E8DEC8] h-60">
-              <img src={AUTHENTIC_IMAGES[0].src} alt={AUTHENTIC_IMAGES[0].title} className="w-full h-full object-cover" />
-            </div>
-            <div className="rounded-2xl overflow-hidden shadow-lg border border-[#E8DEC8] h-60">
-              <img src={AUTHENTIC_IMAGES[1].src} alt={AUTHENTIC_IMAGES[1].title} className="w-full h-full object-cover" />
-            </div>
-            <div className="rounded-2xl overflow-hidden shadow-lg border border-[#E8DEC8] h-60">
-              <img src={AUTHENTIC_IMAGES[3].src} alt={AUTHENTIC_IMAGES[3].title} className="w-full h-full object-cover" />
-            </div>
-          </div>
-        </div>
-
         {/* Core Features Breakdown */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 pt-8">
           <div className="card rounded-3xl p-8 bg-white border border-[#E8DEC8] space-y-4">
             <Sparkles className="w-8 h-8 text-[#B88E3E]" />
             <h3 className="font-serif text-2xl font-bold">5-Star Palace Aesthetic</h3>
             <p className="text-sm text-[#6B5C52]">
-              Sophisticated decor, floral entrance arches, ceiling lights, and spacious floor plans for beautiful memories.
+              Sophisticated decor, floral entrance arches, ceiling lights, and spacious marble-touch floor plans for beautiful memories.
             </p>
           </div>
 
