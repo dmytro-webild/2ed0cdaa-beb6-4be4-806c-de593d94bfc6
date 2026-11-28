@@ -1,9 +1,11 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { Phone, MessageCircle, MapPin, Mail, Sparkles, Building, Users, ShieldCheck, Heart, Calendar, CheckCircle2, Crown, ChevronRight } from "lucide-react";
+import { Phone, MessageCircle, MapPin, Mail, Sparkles, Building, Users, ShieldCheck, Calendar, CheckCircle2, Crown, ChevronRight } from "lucide-react";
+import { AUTHENTIC_IMAGES } from "@/utils/authenticMedia";
 
 export default function HomePage() {
   const [formSubmitted, setFormSubmitted] = useState(false);
+  const [activePhoto, setActivePhoto] = useState(0);
   const [formData, setFormData] = useState({
     name: "",
     phone: "",
@@ -19,17 +21,15 @@ export default function HomePage() {
     setFormSubmitted(true);
   };
 
-  const authenticImage = "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795877582237-bomk2m9t.jpg";
-
   return (
     <>
       {/* SECTION 1: HERO */}
       <div id="hero" data-webild-section="HeroSection" data-webild-section-id="HeroSection-1" data-section="hero">
-        <section className="relative min-h-[90vh] flex items-center justify-center bg-[#1F150E] text-[#FAF7F2] overflow-hidden py-24 px-4">
-          {/* Subtle Ambient Background Layer featuring authentic venue photo */}
-          <div className="absolute inset-0 z-0 opacity-25">
+        <section className="relative min-h-[92vh] flex items-center justify-center bg-[#1F150E] text-[#FAF7F2] overflow-hidden py-24 px-4">
+          {/* Ambient Background Layer featuring authentic venue photo */}
+          <div className="absolute inset-0 z-0 opacity-30">
             <img
-              src={authenticImage}
+              src={AUTHENTIC_IMAGES[0].src}
               alt="Shamim Palace Banquet Grand Interior Hallway decor"
               className="w-full h-full object-cover filter brightness-75 blur-[1px]"
             />
@@ -120,25 +120,27 @@ export default function HomePage() {
               </p>
             </div>
 
-            {/* Venue Floor Cards Grid */}
+            {/* Venue Floor Cards Grid with Authentic Images */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
               {/* Ground Floor */}
-              <div className="card rounded-3xl p-6 bg-white border border-[#E8DEC8] space-y-4 hover:shadow-xl transition-all flex flex-col justify-between">
-                <div className="space-y-4">
-                  <div className="w-12 h-12 rounded-2xl bg-[#F4EFE6] flex items-center justify-center text-[#B88E3E]">
-                    <Building className="w-6 h-6" />
+              <div className="card rounded-3xl overflow-hidden bg-white border border-[#E8DEC8] space-y-4 hover:shadow-xl transition-all flex flex-col justify-between">
+                <div>
+                  <div className="h-44 overflow-hidden relative">
+                    <img src={AUTHENTIC_IMAGES[5].src} alt="Ground Floor Banquet Hall" className="w-full h-full object-cover" />
                   </div>
-                  <h3 className="font-serif text-2xl font-bold text-[#2A1E17]">
-                    Ground Floor
-                  </h3>
-                  <span className="inline-block px-3 py-1 rounded-full bg-[#F4EFE6] text-xs font-bold text-[#B88E3E]">
-                    Huge Spacious Banquet Hall
-                  </span>
-                  <p className="text-sm text-[#6B5C52] leading-relaxed">
-                    Expansive ground level floor with high ceilings, perfect for lavish welcome decor, stage setups, floral mandaps, and guest receptions.
-                  </p>
+                  <div className="p-6 space-y-3">
+                    <h3 className="font-serif text-2xl font-bold text-[#2A1E17]">
+                      Ground Floor
+                    </h3>
+                    <span className="inline-block px-3 py-1 rounded-full bg-[#F4EFE6] text-xs font-bold text-[#B88E3E]">
+                      Huge Spacious Banquet Hall
+                    </span>
+                    <p className="text-sm text-[#6B5C52] leading-relaxed">
+                      Expansive ground level floor with high ceilings, perfect for lavish welcome decor, stage setups, floral mandaps, and guest receptions.
+                    </p>
+                  </div>
                 </div>
-                <div className="pt-4 border-t border-[#E8DEC8]">
+                <div className="p-6 pt-0 border-t border-transparent">
                   <Link to="/venue" className="inline-flex items-center text-xs font-bold text-[#B88E3E] hover:underline gap-1">
                     Floor Details <ChevronRight className="w-3.5 h-3.5" />
                   </Link>
@@ -146,22 +148,24 @@ export default function HomePage() {
               </div>
 
               {/* First Floor */}
-              <div className="card rounded-3xl p-6 bg-white border border-[#E8DEC8] space-y-4 hover:shadow-xl transition-all flex flex-col justify-between">
-                <div className="space-y-4">
-                  <div className="w-12 h-12 rounded-2xl bg-[#F4EFE6] flex items-center justify-center text-[#B88E3E]">
-                    <Sparkles className="w-6 h-6" />
+              <div className="card rounded-3xl overflow-hidden bg-white border border-[#E8DEC8] space-y-4 hover:shadow-xl transition-all flex flex-col justify-between">
+                <div>
+                  <div className="h-44 overflow-hidden relative">
+                    <img src={AUTHENTIC_IMAGES[1].src} alt="First Floor AC Banquet Hall" className="w-full h-full object-cover" />
                   </div>
-                  <h3 className="font-serif text-2xl font-bold text-[#2A1E17]">
-                    First Floor
-                  </h3>
-                  <span className="inline-block px-3 py-1 rounded-full bg-[#F4EFE6] text-xs font-bold text-[#B88E3E]">
-                    Fully Air-Conditioned Hall
-                  </span>
-                  <p className="text-sm text-[#6B5C52] leading-relaxed">
-                    Climate-controlled luxury banquet space with central air conditioning and elegant lighting for ceremonies and evening receptions.
-                  </p>
+                  <div className="p-6 space-y-3">
+                    <h3 className="font-serif text-2xl font-bold text-[#2A1E17]">
+                      First Floor
+                    </h3>
+                    <span className="inline-block px-3 py-1 rounded-full bg-[#F4EFE6] text-xs font-bold text-[#B88E3E]">
+                      Fully Air-Conditioned Hall
+                    </span>
+                    <p className="text-sm text-[#6B5C52] leading-relaxed">
+                      Climate-controlled luxury banquet space with central air conditioning and elegant lighting for ceremonies and evening receptions.
+                    </p>
+                  </div>
                 </div>
-                <div className="pt-4 border-t border-[#E8DEC8]">
+                <div className="p-6 pt-0 border-t border-transparent">
                   <Link to="/venue" className="inline-flex items-center text-xs font-bold text-[#B88E3E] hover:underline gap-1">
                     Floor Details <ChevronRight className="w-3.5 h-3.5" />
                   </Link>
@@ -169,22 +173,24 @@ export default function HomePage() {
               </div>
 
               {/* Second Floor */}
-              <div className="card rounded-3xl p-6 bg-white border border-[#E8DEC8] space-y-4 hover:shadow-xl transition-all flex flex-col justify-between">
-                <div className="space-y-4">
-                  <div className="w-12 h-12 rounded-2xl bg-[#F4EFE6] flex items-center justify-center text-[#B88E3E]">
-                    <ShieldCheck className="w-6 h-6" />
+              <div className="card rounded-3xl overflow-hidden bg-white border border-[#E8DEC8] space-y-4 hover:shadow-xl transition-all flex flex-col justify-between">
+                <div>
+                  <div className="h-44 overflow-hidden relative">
+                    <img src={AUTHENTIC_IMAGES[2].src} alt="Second Floor AC Banquet Hall" className="w-full h-full object-cover" />
                   </div>
-                  <h3 className="font-serif text-2xl font-bold text-[#2A1E17]">
-                    Second Floor
-                  </h3>
-                  <span className="inline-block px-3 py-1 rounded-full bg-[#F4EFE6] text-xs font-bold text-[#B88E3E]">
-                    Fully Air-Conditioned Hall
-                  </span>
-                  <p className="text-sm text-[#6B5C52] leading-relaxed">
-                    Spacious AC celebration floor for Nikah rituals, Sangeet performances, walima gatherings, and main stage programs.
-                  </p>
+                  <div className="p-6 space-y-3">
+                    <h3 className="font-serif text-2xl font-bold text-[#2A1E17]">
+                      Second Floor
+                    </h3>
+                    <span className="inline-block px-3 py-1 rounded-full bg-[#F4EFE6] text-xs font-bold text-[#B88E3E]">
+                      Fully Air-Conditioned Hall
+                    </span>
+                    <p className="text-sm text-[#6B5C52] leading-relaxed">
+                      Spacious AC celebration floor for Nikah rituals, Sangeet performances, walima gatherings, and main stage programs.
+                    </p>
+                  </div>
                 </div>
-                <div className="pt-4 border-t border-[#E8DEC8]">
+                <div className="p-6 pt-0 border-t border-transparent">
                   <Link to="/venue" className="inline-flex items-center text-xs font-bold text-[#B88E3E] hover:underline gap-1">
                     Floor Details <ChevronRight className="w-3.5 h-3.5" />
                   </Link>
@@ -192,22 +198,24 @@ export default function HomePage() {
               </div>
 
               {/* Dedicated Dining Hall */}
-              <div className="card rounded-3xl p-6 bg-white border border-[#E8DEC8] space-y-4 hover:shadow-xl transition-all flex flex-col justify-between">
-                <div className="space-y-4">
-                  <div className="w-12 h-12 rounded-2xl bg-[#F4EFE6] flex items-center justify-center text-[#B88E3E]">
-                    <Heart className="w-6 h-6" />
+              <div className="card rounded-3xl overflow-hidden bg-white border border-[#E8DEC8] space-y-4 hover:shadow-xl transition-all flex flex-col justify-between">
+                <div>
+                  <div className="h-44 overflow-hidden relative">
+                    <img src={AUTHENTIC_IMAGES[3].src} alt="Dedicated Dining Hall" className="w-full h-full object-cover" />
                   </div>
-                  <h3 className="font-serif text-2xl font-bold text-[#2A1E17]">
-                    Dedicated Dining Hall
-                  </h3>
-                  <span className="inline-block px-3 py-1 rounded-full bg-[#F4EFE6] text-xs font-bold text-[#B88E3E]">
-                    Exclusive Catering Floor
-                  </span>
-                  <p className="text-sm text-[#6B5C52] leading-relaxed">
-                    A separate dining floor designed specifically for catering service, traditional dining, and buffet setups to prevent crowd crowding.
-                  </p>
+                  <div className="p-6 space-y-3">
+                    <h3 className="font-serif text-2xl font-bold text-[#2A1E17]">
+                      Dedicated Dining Hall
+                    </h3>
+                    <span className="inline-block px-3 py-1 rounded-full bg-[#F4EFE6] text-xs font-bold text-[#B88E3E]">
+                      Exclusive Catering Floor
+                    </span>
+                    <p className="text-sm text-[#6B5C52] leading-relaxed">
+                      A separate dining floor designed specifically for catering service, traditional dining, and buffet setups to prevent crowd crowding.
+                    </p>
+                  </div>
                 </div>
-                <div className="pt-4 border-t border-[#E8DEC8]">
+                <div className="p-6 pt-0 border-t border-transparent">
                   <Link to="/venue" className="inline-flex items-center text-xs font-bold text-[#B88E3E] hover:underline gap-1">
                     Floor Details <ChevronRight className="w-3.5 h-3.5" />
                   </Link>
@@ -250,8 +258,8 @@ export default function HomePage() {
             <div className="lg:col-span-5 relative">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
                 <img
-                  src={authenticImage}
-                  alt="Shamim Palace Banquet Decor & Hallway"
+                  src={AUTHENTIC_IMAGES[4].src}
+                  alt="Shamim Palace Banquet Entrance & Exterior"
                   className="w-full h-[450px] object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#2A1E17]/90 via-transparent to-transparent flex items-end p-6">
@@ -424,7 +432,7 @@ export default function HomePage() {
         </section>
       </div>
 
-      {/* SECTION 6: GALLERY SHOWCASE */}
+      {/* SECTION 6: GALLERY SHOWCASE & INTERACTIVE PHOTO VIEWER */}
       <div id="gallery" data-webild-section="GallerySection" data-webild-section-id="GallerySection-1" data-section="gallery">
         <section className="py-20 px-4 bg-[#FAF7F2] text-[#2A1E17]">
           <div className="max-w-7xl mx-auto space-y-12">
@@ -433,40 +441,58 @@ export default function HomePage() {
                 Authentic Venue Media
               </span>
               <h2 className="font-serif text-3xl sm:text-5xl font-bold">
-                GALLERY
+                GALLERY SHOWCASE
               </h2>
               <p className="text-base text-[#6B5C52]">
-                Explore original photographs of Shamim Palace Banquet.
+                Original photographs of Shamim Palace Banquet. Click on any thumbnail to preview the hall space in detail.
               </p>
             </div>
 
-            <div className="max-w-4xl mx-auto">
-              <div className="group relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white h-96 sm:h-[480px]">
+            {/* Featured Active Photograph Showcase */}
+            <div className="max-w-5xl mx-auto space-y-6">
+              <div className="group relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white h-96 sm:h-[500px]">
                 <img
-                  src={authenticImage}
-                  alt="Shamim Palace Banquet Decor & Floral Hallway"
-                  className="w-full h-full object-cover"
+                  src={AUTHENTIC_IMAGES[activePhoto].src}
+                  alt={AUTHENTIC_IMAGES[activePhoto].title}
+                  className="w-full h-full object-cover transition-all duration-500"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#1F150E]/90 via-transparent to-transparent flex flex-col justify-end p-8">
-                  <span className="text-xs font-bold uppercase tracking-widest text-[#C5A059]">
-                    Shamim Palace Banquet Decor
+                <div className="absolute inset-0 bg-gradient-to-t from-[#1F150E]/90 via-transparent to-transparent flex flex-col justify-end p-8 text-white">
+                  <span className="inline-block px-3 py-1 rounded-full bg-[#C5A059] text-white text-[10px] font-bold uppercase tracking-widest w-fit mb-2">
+                    {AUTHENTIC_IMAGES[activePhoto].category}
                   </span>
-                  <h3 className="font-serif text-2xl sm:text-3xl font-bold text-white mt-1">
-                    Grand Floral Hallway & Entrance Illuminations
+                  <h3 className="font-serif text-2xl sm:text-4xl font-bold text-white">
+                    {AUTHENTIC_IMAGES[activePhoto].title}
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#D1C4B8] mt-2">
-                    22 Hossain Shah Road, Mominpore, Kolkata • Owner: Md Shamim Aktar
+                  <p className="text-xs sm:text-sm text-[#D1C4B8] mt-2 max-w-2xl">
+                    {AUTHENTIC_IMAGES[activePhoto].description}
                   </p>
                 </div>
               </div>
+
+              {/* Thumbnails Row */}
+              <div className="grid grid-cols-3 sm:grid-cols-6 gap-3">
+                {AUTHENTIC_IMAGES.map((img, idx) => (
+                  <button
+                    key={idx}
+                    onClick={() => setActivePhoto(idx)}
+                    className={`relative rounded-xl overflow-hidden h-20 border-2 transition-all ${
+                      activePhoto === idx
+                        ? "border-[#B88E3E] ring-2 ring-[#B88E3E]/50 scale-105"
+                        : "border-transparent opacity-70 hover:opacity-100"
+                    }`}
+                  >
+                    <img src={img.src} alt={img.title} className="w-full h-full object-cover" />
+                  </button>
+                ))}
+              </div>
             </div>
 
-            <div className="text-center">
+            <div className="text-center pt-4">
               <Link
                 to="/gallery"
                 className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-[#B88E3E] text-white font-bold text-xs uppercase tracking-wider hover:bg-[#99732F] transition-all shadow-md"
               >
-                View Full Palace Gallery
+                View All Venue Photos
               </Link>
             </div>
           </div>

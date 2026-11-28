@@ -1,8 +1,7 @@
 import { Calendar, Phone, MessageCircle, Sparkles, Heart, Users, Award, Crown } from "lucide-react";
+import { AUTHENTIC_IMAGES } from "@/utils/authenticMedia";
 
 export default function EventsPage() {
-  const authenticImage = "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795877582237-bomk2m9t.jpg";
-
   const eventsList = [
     {
       title: "Weddings",
@@ -61,7 +60,7 @@ export default function EventsPage() {
         <div className="card rounded-3xl overflow-hidden bg-white border border-[#E8DEC8] grid grid-cols-1 lg:grid-cols-12 shadow-xl">
           <div className="lg:col-span-5 relative h-72 lg:h-auto">
             <img
-              src={authenticImage}
+              src={AUTHENTIC_IMAGES[2].src}
               alt="Shamim Palace Banquet Event Ambience"
               className="w-full h-full object-cover"
             />
@@ -84,7 +83,7 @@ export default function EventsPage() {
                 <Phone className="w-4 h-4" /> Call +91 84204 66636
               </a>
               <a
-                href="https://wa.me/918420466636?text=Hello%20Shamim%20Palace%20Banquet..."
+                href="https://wa.me/918420466636?text=Hello%20Shamim%20Palace%20Banquet%2C%20I%20would%20like%20to%20enquire%20about%20booking%20the%20venue."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#25D366] text-white font-bold text-xs uppercase tracking-wider hover:bg-[#1EBE57] transition-colors shadow-md"
