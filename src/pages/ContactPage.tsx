@@ -23,7 +23,7 @@ export default function ContactPage() {
       <div className="max-w-7xl mx-auto space-y-16">
         {/* Header */}
         <div className="text-center space-y-4 max-w-3xl mx-auto">
-          <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#B88E3E]">
+          <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#B88E3E]">
             Get In Touch
           </span>
           <h1 className="font-serif text-4xl sm:text-6xl font-bold">
@@ -46,7 +46,7 @@ export default function ContactPage() {
                 <div className="flex items-start gap-3">
                   <MapPin className="w-5 h-5 text-[#B88E3E] shrink-0 mt-0.5" />
                   <div>
-                    <p className="font-semibold text-[#2A1E17]">Address:</p>
+                    <p className="font-bold text-[#2A1E17]">Exact Address:</p>
                     <p>22 Hossain Shah Road, Mominpore, Kolkata, West Bengal, India</p>
                   </div>
                 </div>
@@ -54,7 +54,7 @@ export default function ContactPage() {
                 <div className="flex items-start gap-3">
                   <Phone className="w-5 h-5 text-[#B88E3E] shrink-0 mt-0.5" />
                   <div>
-                    <p className="font-semibold text-[#2A1E17]">Phone & WhatsApp:</p>
+                    <p className="font-bold text-[#2A1E17]">Phone & WhatsApp:</p>
                     <a href="tel:+918420466636" className="text-[#B88E3E] font-bold hover:underline">
                       +91 84204 66636
                     </a>
@@ -64,8 +64,8 @@ export default function ContactPage() {
                 <div className="flex items-start gap-3">
                   <Mail className="w-5 h-5 text-[#B88E3E] shrink-0 mt-0.5" />
                   <div>
-                    <p className="font-semibold text-[#2A1E17]">Email:</p>
-                    <a href="mailto:shamimpalace22@gmail.com" className="text-[#B88E3E] hover:underline">
+                    <p className="font-bold text-[#2A1E17]">Email:</p>
+                    <a href="mailto:shamimpalace22@gmail.com" className="text-[#B88E3E] font-semibold hover:underline">
                       shamimpalace22@gmail.com
                     </a>
                   </div>
@@ -74,15 +74,15 @@ export default function ContactPage() {
                 <div className="flex items-start gap-3">
                   <ShieldCheck className="w-5 h-5 text-[#B88E3E] shrink-0 mt-0.5" />
                   <div>
-                    <p className="font-semibold text-[#2A1E17]">Owner / Proprietor:</p>
-                    <p className="text-[#2A1E17] font-medium">Md Shamim Aktar</p>
+                    <p className="font-bold text-[#2A1E17]">Owner / Proprietor:</p>
+                    <p className="text-[#2A1E17] font-semibold">Md Shamim Aktar</p>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-3">
                   <Clock className="w-5 h-5 text-[#B88E3E] shrink-0 mt-0.5" />
                   <div>
-                    <p className="font-semibold text-[#2A1E17]">Office & Tour Hours:</p>
+                    <p className="font-bold text-[#2A1E17]">Office Hours:</p>
                     <p>Monday – Sunday: 10:00 AM – 9:00 PM</p>
                   </div>
                 </div>
@@ -90,7 +90,7 @@ export default function ContactPage() {
 
               {/* Functional Action Buttons */}
               <div className="pt-4 border-t border-[#E8DEC8] space-y-3">
-                <p className="text-xs font-semibold text-[#6B5C52] uppercase tracking-wider">
+                <p className="text-xs font-bold text-[#6B5C52] uppercase tracking-wider">
                   Direct Contact Buttons:
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -115,11 +115,11 @@ export default function ContactPage() {
             {/* Capacity Highlight Box */}
             <div className="p-6 rounded-3xl bg-[#2A1E17] text-[#FAF7F2] border border-[#C5A059]/40 space-y-2">
               <span className="text-xs font-bold uppercase tracking-widest text-[#C5A059]">
-                Venue Capacity Reminder
+                Venue Details
               </span>
-              <p className="font-serif text-xl font-bold">800 – 1,000 Guests Combined</p>
+              <p className="font-serif text-xl font-bold">800 – 1,000 Guests Combined Capacity</p>
               <p className="text-xs text-[#D1C4B8]">
-                Ground Floor Hall + 1st AC Hall + 2nd AC Hall + Dedicated Dining Hall.
+                Ground Floor + 1st AC Floor + 2nd AC Floor + Dedicated Dining Hall.
               </p>
             </div>
           </div>
@@ -135,7 +135,7 @@ export default function ContactPage() {
                   Booking Enquiry Received!
                 </h3>
                 <p className="text-sm text-[#6B5C52] max-w-md mx-auto leading-relaxed">
-                  Thank you, <strong>{formData.name || "Valued Guest"}</strong>. Owner Md Shamim Aktar and our event coordinator will review your requested date and reach out to you via phone/WhatsApp.
+                  Thank you, <strong>{formData.name || "Valued Guest"}</strong>. Owner Md Shamim Aktar and our event team will review your requested date and reach out to you directly.
                 </p>
                 <button
                   onClick={() => setFormSubmitted(false)}
@@ -157,8 +157,8 @@ export default function ContactPage() {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-semibold text-[#2A1E17] mb-1">
-                      Full Name *
+                    <label className="block text-xs font-bold text-[#2A1E17] mb-1">
+                      Customer Name *
                     </label>
                     <input
                       type="text"
@@ -166,13 +166,13 @@ export default function ContactPage() {
                       placeholder="Enter your name"
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                      className="w-full px-4 py-3 rounded-lg border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E]"
+                      className="w-full px-4 py-3 rounded-xl border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E]"
                     />
                   </div>
 
                   <div>
-                    <label className="block text-xs font-semibold text-[#2A1E17] mb-1">
-                      Phone / WhatsApp Number *
+                    <label className="block text-xs font-bold text-[#2A1E17] mb-1">
+                      Phone Number *
                     </label>
                     <input
                       type="tel"
@@ -180,83 +180,85 @@ export default function ContactPage() {
                       placeholder="+91 Phone number"
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                      className="w-full px-4 py-3 rounded-lg border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E]"
+                      className="w-full px-4 py-3 rounded-xl border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E]"
                     />
                   </div>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-semibold text-[#2A1E17] mb-1">
+                    <label className="block text-xs font-bold text-[#2A1E17] mb-1">
                       Email Address
                     </label>
                     <input
                       type="email"
-                      placeholder="your.email@gmail.com"
+                      placeholder="shamimpalace22@gmail.com"
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      className="w-full px-4 py-3 rounded-lg border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E]"
+                      className="w-full px-4 py-3 rounded-xl border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E]"
                     />
                   </div>
 
                   <div>
-                    <label className="block text-xs font-semibold text-[#2A1E17] mb-1">
-                      Event Category *
+                    <label className="block text-xs font-bold text-[#2A1E17] mb-1">
+                      Event Type *
                     </label>
                     <select
                       value={formData.eventType}
                       onChange={(e) => setFormData({ ...formData, eventType: e.target.value })}
-                      className="w-full px-4 py-3 rounded-lg border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E] bg-white"
+                      className="w-full px-4 py-3 rounded-xl border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E] bg-white"
                     >
-                      <option value="Wedding">Wedding Rituals & Reception</option>
-                      <option value="Walima">Walima & Nikah Ceremony</option>
-                      <option value="Sangeet">Sangeet & Ring Ceremony</option>
-                      <option value="Birthday">Birthday / Anniversary Party</option>
-                      <option value="Corporate">Corporate / Conference Gala</option>
-                      <option value="Other">Other Celebration</option>
+                      <option value="Wedding">Wedding</option>
+                      <option value="Reception">Reception</option>
+                      <option value="Engagement">Engagement / Sangeet</option>
+                      <option value="Anniversary">Anniversary</option>
+                      <option value="Birthday">Birthday</option>
+                      <option value="Family Function">Family Function</option>
+                      <option value="Corporate Event">Corporate Event</option>
                     </select>
                   </div>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-semibold text-[#2A1E17] mb-1">
-                      Preferred Event Date
+                    <label className="block text-xs font-bold text-[#2A1E17] mb-1">
+                      Event Date *
                     </label>
                     <input
                       type="date"
+                      required
                       value={formData.eventDate}
                       onChange={(e) => setFormData({ ...formData, eventDate: e.target.value })}
-                      className="w-full px-4 py-3 rounded-lg border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E]"
+                      className="w-full px-4 py-3 rounded-xl border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E]"
                     />
                   </div>
 
                   <div>
-                    <label className="block text-xs font-semibold text-[#2A1E17] mb-1">
-                      Estimated Guest Count
+                    <label className="block text-xs font-bold text-[#2A1E17] mb-1">
+                      Guest Count *
                     </label>
                     <select
                       value={formData.guestCount}
                       onChange={(e) => setFormData({ ...formData, guestCount: e.target.value })}
-                      className="w-full px-4 py-3 rounded-lg border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E] bg-white"
+                      className="w-full px-4 py-3 rounded-xl border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E] bg-white"
                     >
                       <option value="200-500">200 – 500 Guests</option>
                       <option value="500-800">500 – 800 Guests</option>
-                      <option value="800-1000">800 – 1,000 Guests (Full Palace)</option>
+                      <option value="800-1000">800 – 1,000 Guests</option>
                     </select>
                   </div>
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold text-[#2A1E17] mb-1">
+                  <label className="block text-xs font-bold text-[#2A1E17] mb-1">
                     Special Demands / Notes
                   </label>
                   <textarea
-                    rows={4}
-                    placeholder="Provide additional details regarding stage decor, dining arrangement..."
+                    rows={3}
+                    placeholder="Provide additional details regarding floor preferences, catering or stage decor..."
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    className="w-full px-4 py-3 rounded-lg border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E]"
+                    className="w-full px-4 py-3 rounded-xl border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E]"
                   />
                 </div>
 
@@ -269,6 +271,32 @@ export default function ContactPage() {
                 </button>
               </form>
             )}
+          </div>
+        </div>
+
+        {/* Google Maps Section */}
+        <div className="pt-8 space-y-6">
+          <div className="text-center space-y-2">
+            <span className="text-xs font-bold uppercase tracking-widest text-[#B88E3E]">
+              Location & Access
+            </span>
+            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#2A1E17]">
+              GOOGLE MAPS LOCATION
+            </h2>
+            <p className="text-sm text-[#6B5C52]">
+              22 Hossain Shah Road, Mominpore, Kolkata, West Bengal, India
+            </p>
+          </div>
+
+          <div className="rounded-3xl overflow-hidden shadow-xl border-4 border-white h-96 w-full">
+            <iframe
+              title="Shamim Palace Banquet Google Maps Location"
+              src="https://maps.google.com/maps?q=22%20Hossain%20Shah%20Road,%20Mominpore,%20Kolkata,%20West%20Bengal,%20India&t=&z=16&ie=UTF8&iwloc=&output=embed"
+              className="w-full h-full border-0"
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
           </div>
         </div>
       </div>

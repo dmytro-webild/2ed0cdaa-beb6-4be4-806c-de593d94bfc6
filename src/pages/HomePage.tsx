@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { Phone, MessageCircle, MapPin, Mail, Sparkles, Building, Users, ShieldCheck, Heart, Award, Calendar, CheckCircle2 } from "lucide-react";
-import Media from "@/components/kit/Media";
+import { Phone, MessageCircle, MapPin, Mail, Sparkles, Building, Users, ShieldCheck, Heart, Calendar, CheckCircle2, Crown, ChevronRight } from "lucide-react";
 
 export default function HomePage() {
   const [formSubmitted, setFormSubmitted] = useState(false);
@@ -20,57 +19,59 @@ export default function HomePage() {
     setFormSubmitted(true);
   };
 
+  const authenticImage = "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795877582237-bomk2m9t.jpg";
+
   return (
     <>
       {/* SECTION 1: HERO */}
       <div id="hero" data-webild-section="HeroSection" data-webild-section-id="HeroSection-1" data-section="hero">
-        <section className="relative min-h-[85vh] flex items-center justify-center bg-[#1F150E] text-[#FAF7F2] overflow-hidden py-20 px-4">
-          {/* Subtle Ambient Background Layer */}
-          <div className="absolute inset-0 z-0 opacity-30">
-            <Media
-              src="https://storage.googleapis.com/webild/default/templates/luxury-real-estate/statement-1600.webp"
-              alt="Shamim Palace Banquet Luxury Ambience"
-              className="w-full h-full object-cover"
+        <section className="relative min-h-[90vh] flex items-center justify-center bg-[#1F150E] text-[#FAF7F2] overflow-hidden py-24 px-4">
+          {/* Subtle Ambient Background Layer featuring authentic venue photo */}
+          <div className="absolute inset-0 z-0 opacity-25">
+            <img
+              src={authenticImage}
+              alt="Shamim Palace Banquet Grand Interior Hallway decor"
+              className="w-full h-full object-cover filter brightness-75 blur-[1px]"
             />
           </div>
-          <div className="absolute inset-0 bg-gradient-to-t from-[#1F150E] via-[#1F150E]/80 to-transparent z-0" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#1F150E] via-[#1F150E]/85 to-[#1F150E]/60 z-0" />
 
           {/* Hero Content */}
-          <div className="relative z-10 max-w-5xl mx-auto text-center space-y-6">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#B88E3E]/20 border border-[#B88E3E]/40 text-[#C5A059] text-xs font-semibold tracking-widest uppercase">
-              <Sparkles className="w-3.5 h-3.5" />
-              Kolkata's Premier Celebration Destination
+          <div className="relative z-10 max-w-5xl mx-auto text-center space-y-8">
+            <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-[#B88E3E]/20 border border-[#B88E3E]/40 text-[#C5A059] text-xs font-bold tracking-widest uppercase shadow-inner">
+              <Crown className="w-4 h-4" />
+              Kolkata's Premier Luxury Banquet & Celebration Venue
             </div>
 
-            <h1 className="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-[#FAF7F2] leading-tight">
+            <h1 className="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-[#FAF7F2] leading-tight drop-shadow-md">
               SHAMIM PALACE <span className="block text-[#C5A059] italic font-normal text-3xl sm:text-5xl lg:text-6xl mt-2">BANQUET</span>
             </h1>
 
-            <p className="font-serif italic text-xl sm:text-2xl text-[#E5D9C5] max-w-3xl mx-auto">
+            <p className="font-serif italic text-2xl sm:text-3xl text-[#E5D9C5] max-w-3xl mx-auto leading-snug">
               "Where Grand Celebrations Become Beautiful Memories."
             </p>
 
             <p className="text-sm sm:text-base text-[#D1C4B8] max-w-2xl mx-auto leading-relaxed">
-              Experience grand luxury at 22 Hossain Shah Road, Mominpore, Kolkata. Featuring 3 spacious banquet floors, dedicated dining hall, and capacity for 800–1,000 guests.
+              Experience regal luxury at 22 Hossain Shah Road, Mominpore, Kolkata. Featuring 3 spacious banquet floors, a dedicated dining hall, and a combined capacity for 800–1,000 guests.
             </p>
 
             {/* Quick Venue Badge Highlights */}
-            <div className="pt-4 grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl mx-auto">
-              <div className="p-3 rounded-lg bg-[#2A1E17]/80 border border-[#3D2C22] text-center">
-                <span className="block text-xs text-[#C5A059]">Ground Floor</span>
-                <span className="text-sm font-semibold text-white">Spacious Grand Hall</span>
+            <div className="pt-4 grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-4xl mx-auto">
+              <div className="p-4 rounded-2xl bg-[#2A1E17]/90 border border-[#3D2C22] text-center shadow-lg">
+                <span className="block text-xs uppercase font-bold text-[#C5A059] tracking-wider">Ground Floor</span>
+                <span className="text-sm font-semibold text-white mt-1 block">Huge Spacious Hall</span>
               </div>
-              <div className="p-3 rounded-lg bg-[#2A1E17]/80 border border-[#3D2C22] text-center">
-                <span className="block text-xs text-[#C5A059]">1st & 2nd Floor</span>
-                <span className="text-sm font-semibold text-white">Fully AC Halls</span>
+              <div className="p-4 rounded-2xl bg-[#2A1E17]/90 border border-[#3D2C22] text-center shadow-lg">
+                <span className="block text-xs uppercase font-bold text-[#C5A059] tracking-wider">First Floor</span>
+                <span className="text-sm font-semibold text-white mt-1 block">Fully AC Banquet Hall</span>
               </div>
-              <div className="p-3 rounded-lg bg-[#2A1E17]/80 border border-[#3D2C22] text-center">
-                <span className="block text-xs text-[#C5A059]">Dining Space</span>
-                <span className="text-sm font-semibold text-white">Dedicated Dining Hall</span>
+              <div className="p-4 rounded-2xl bg-[#2A1E17]/90 border border-[#3D2C22] text-center shadow-lg">
+                <span className="block text-xs uppercase font-bold text-[#C5A059] tracking-wider">Second Floor</span>
+                <span className="text-sm font-semibold text-white mt-1 block">Fully AC Banquet Hall</span>
               </div>
-              <div className="p-3 rounded-lg bg-[#2A1E17]/80 border border-[#3D2C22] text-center">
-                <span className="block text-xs text-[#C5A059]">Capacity</span>
-                <span className="text-sm font-semibold text-white">800 – 1,000 Guests</span>
+              <div className="p-4 rounded-2xl bg-[#2A1E17]/90 border border-[#3D2C22] text-center shadow-lg">
+                <span className="block text-xs uppercase font-bold text-[#C5A059] tracking-wider">Dining Space</span>
+                <span className="text-sm font-semibold text-white mt-1 block">Dedicated Dining Hall</span>
               </div>
             </div>
 
@@ -78,7 +79,7 @@ export default function HomePage() {
             <div className="pt-6 flex flex-wrap items-center justify-center gap-4">
               <a
                 href="tel:+918420466636"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#B88E3E] text-white font-semibold text-sm hover:bg-[#99732F] transition-all shadow-lg hover:scale-105"
+                className="inline-flex items-center gap-2 px-7 py-4 rounded-full bg-[#B88E3E] text-white font-bold text-sm hover:bg-[#99732F] transition-all shadow-xl hover:scale-105"
               >
                 <Phone className="w-4 h-4" />
                 Call Now (+91 84204 66636)
@@ -87,14 +88,14 @@ export default function HomePage() {
                 href="https://wa.me/918420466636?text=Hello%20Shamim%20Palace%20Banquet%2C%20I%20would%20like%20to%20enquire%20about%20booking%20the%20venue."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#25D366] text-white font-semibold text-sm hover:bg-[#1EBE57] transition-all shadow-lg hover:scale-105"
+                className="inline-flex items-center gap-2 px-7 py-4 rounded-full bg-[#25D366] text-white font-bold text-sm hover:bg-[#1EBE57] transition-all shadow-xl hover:scale-105"
               >
                 <MessageCircle className="w-4 h-4 fill-current" />
                 WhatsApp Enquiry
               </a>
               <a
                 href="#contact"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-[#C5A059] text-[#C5A059] font-semibold text-sm hover:bg-[#C5A059] hover:text-[#1F150E] transition-all"
+                className="inline-flex items-center gap-2 px-7 py-4 rounded-full border border-[#C5A059] text-[#C5A059] font-bold text-sm hover:bg-[#C5A059] hover:text-[#1F150E] transition-all"
               >
                 Book Venue Online
               </a>
@@ -108,8 +109,8 @@ export default function HomePage() {
         <section className="py-20 px-4 bg-[#FAF7F2] text-[#2A1E17]">
           <div className="max-w-7xl mx-auto space-y-12">
             <div className="text-center space-y-3 max-w-3xl mx-auto">
-              <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#B88E3E]">
-                Architectural Splendor
+              <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#B88E3E]">
+                Palace Architecture & Layout
               </span>
               <h2 className="font-serif text-3xl sm:text-5xl font-bold">
                 OUR VENUE
@@ -122,88 +123,116 @@ export default function HomePage() {
             {/* Venue Floor Cards Grid */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
               {/* Ground Floor */}
-              <div className="card rounded-2xl p-6 bg-white border border-[#E8DEC8] space-y-4 hover:shadow-xl transition-all">
-                <div className="w-12 h-12 rounded-full bg-[#F4EFE6] flex items-center justify-center text-[#B88E3E]">
-                  <Building className="w-6 h-6" />
+              <div className="card rounded-3xl p-6 bg-white border border-[#E8DEC8] space-y-4 hover:shadow-xl transition-all flex flex-col justify-between">
+                <div className="space-y-4">
+                  <div className="w-12 h-12 rounded-2xl bg-[#F4EFE6] flex items-center justify-center text-[#B88E3E]">
+                    <Building className="w-6 h-6" />
+                  </div>
+                  <h3 className="font-serif text-2xl font-bold text-[#2A1E17]">
+                    Ground Floor
+                  </h3>
+                  <span className="inline-block px-3 py-1 rounded-full bg-[#F4EFE6] text-xs font-bold text-[#B88E3E]">
+                    Huge Spacious Banquet Hall
+                  </span>
+                  <p className="text-sm text-[#6B5C52] leading-relaxed">
+                    Expansive ground level floor with high ceilings, perfect for lavish welcome decor, stage setups, floral mandaps, and guest receptions.
+                  </p>
                 </div>
-                <h3 className="font-serif text-xl font-bold text-[#2A1E17]">
-                  Ground Floor
-                </h3>
-                <p className="text-sm font-semibold text-[#B88E3E]">
-                  Huge Spacious Banquet Hall
-                </p>
-                <p className="text-sm text-[#6B5C52] leading-relaxed">
-                  Ideal for grand stage setups, mandap designs, guest receptions, and grand welcome lobbies with generous space and elegant entrance flow.
-                </p>
+                <div className="pt-4 border-t border-[#E8DEC8]">
+                  <Link to="/venue" className="inline-flex items-center text-xs font-bold text-[#B88E3E] hover:underline gap-1">
+                    Floor Details <ChevronRight className="w-3.5 h-3.5" />
+                  </Link>
+                </div>
               </div>
 
               {/* First Floor */}
-              <div className="card rounded-2xl p-6 bg-white border border-[#E8DEC8] space-y-4 hover:shadow-xl transition-all">
-                <div className="w-12 h-12 rounded-full bg-[#F4EFE6] flex items-center justify-center text-[#B88E3E]">
-                  <Sparkles className="w-6 h-6" />
+              <div className="card rounded-3xl p-6 bg-white border border-[#E8DEC8] space-y-4 hover:shadow-xl transition-all flex flex-col justify-between">
+                <div className="space-y-4">
+                  <div className="w-12 h-12 rounded-2xl bg-[#F4EFE6] flex items-center justify-center text-[#B88E3E]">
+                    <Sparkles className="w-6 h-6" />
+                  </div>
+                  <h3 className="font-serif text-2xl font-bold text-[#2A1E17]">
+                    First Floor
+                  </h3>
+                  <span className="inline-block px-3 py-1 rounded-full bg-[#F4EFE6] text-xs font-bold text-[#B88E3E]">
+                    Fully Air-Conditioned Hall
+                  </span>
+                  <p className="text-sm text-[#6B5C52] leading-relaxed">
+                    Climate-controlled luxury banquet space with central air conditioning and elegant lighting for ceremonies and evening receptions.
+                  </p>
                 </div>
-                <h3 className="font-serif text-xl font-bold text-[#2A1E17]">
-                  First Floor
-                </h3>
-                <p className="text-sm font-semibold text-[#B88E3E]">
-                  Fully Air-Conditioned Hall
-                </p>
-                <p className="text-sm text-[#6B5C52] leading-relaxed">
-                  Climate-controlled luxury banquet space with central air conditioning, crystal chandelier lighting, and comfortable seating layouts.
-                </p>
+                <div className="pt-4 border-t border-[#E8DEC8]">
+                  <Link to="/venue" className="inline-flex items-center text-xs font-bold text-[#B88E3E] hover:underline gap-1">
+                    Floor Details <ChevronRight className="w-3.5 h-3.5" />
+                  </Link>
+                </div>
               </div>
 
               {/* Second Floor */}
-              <div className="card rounded-2xl p-6 bg-white border border-[#E8DEC8] space-y-4 hover:shadow-xl transition-all">
-                <div className="w-12 h-12 rounded-full bg-[#F4EFE6] flex items-center justify-center text-[#B88E3E]">
-                  <ShieldCheck className="w-6 h-6" />
+              <div className="card rounded-3xl p-6 bg-white border border-[#E8DEC8] space-y-4 hover:shadow-xl transition-all flex flex-col justify-between">
+                <div className="space-y-4">
+                  <div className="w-12 h-12 rounded-2xl bg-[#F4EFE6] flex items-center justify-center text-[#B88E3E]">
+                    <ShieldCheck className="w-6 h-6" />
+                  </div>
+                  <h3 className="font-serif text-2xl font-bold text-[#2A1E17]">
+                    Second Floor
+                  </h3>
+                  <span className="inline-block px-3 py-1 rounded-full bg-[#F4EFE6] text-xs font-bold text-[#B88E3E]">
+                    Fully Air-Conditioned Hall
+                  </span>
+                  <p className="text-sm text-[#6B5C52] leading-relaxed">
+                    Spacious AC celebration floor for Nikah rituals, Sangeet performances, walima gatherings, and main stage programs.
+                  </p>
                 </div>
-                <h3 className="font-serif text-xl font-bold text-[#2A1E17]">
-                  Second Floor
-                </h3>
-                <p className="text-sm font-semibold text-[#B88E3E]">
-                  Fully Air-Conditioned Hall
-                </p>
-                <p className="text-sm text-[#6B5C52] leading-relaxed">
-                  Spacious AC celebration floor for ceremonies, sangeet, walima gatherings, and main stage performances with prime acoustics.
-                </p>
+                <div className="pt-4 border-t border-[#E8DEC8]">
+                  <Link to="/venue" className="inline-flex items-center text-xs font-bold text-[#B88E3E] hover:underline gap-1">
+                    Floor Details <ChevronRight className="w-3.5 h-3.5" />
+                  </Link>
+                </div>
               </div>
 
               {/* Dedicated Dining Hall */}
-              <div className="card rounded-2xl p-6 bg-white border border-[#E8DEC8] space-y-4 hover:shadow-xl transition-all">
-                <div className="w-12 h-12 rounded-full bg-[#F4EFE6] flex items-center justify-center text-[#B88E3E]">
-                  <Heart className="w-6 h-6" />
+              <div className="card rounded-3xl p-6 bg-white border border-[#E8DEC8] space-y-4 hover:shadow-xl transition-all flex flex-col justify-between">
+                <div className="space-y-4">
+                  <div className="w-12 h-12 rounded-2xl bg-[#F4EFE6] flex items-center justify-center text-[#B88E3E]">
+                    <Heart className="w-6 h-6" />
+                  </div>
+                  <h3 className="font-serif text-2xl font-bold text-[#2A1E17]">
+                    Dedicated Dining Hall
+                  </h3>
+                  <span className="inline-block px-3 py-1 rounded-full bg-[#F4EFE6] text-xs font-bold text-[#B88E3E]">
+                    Exclusive Catering Floor
+                  </span>
+                  <p className="text-sm text-[#6B5C52] leading-relaxed">
+                    A separate dining floor designed specifically for catering service, traditional dining, and buffet setups to prevent crowd crowding.
+                  </p>
                 </div>
-                <h3 className="font-serif text-xl font-bold text-[#2A1E17]">
-                  Dedicated Dining Hall
-                </h3>
-                <p className="text-sm font-semibold text-[#B88E3E]">
-                  Seamless Catering & Feast Setup
-                </p>
-                <p className="text-sm text-[#6B5C52] leading-relaxed">
-                  Separate, hygienic dining area designed to comfortably accommodate high-volume catering, buffet tables, and traditional dining arrangements.
-                </p>
+                <div className="pt-4 border-t border-[#E8DEC8]">
+                  <Link to="/venue" className="inline-flex items-center text-xs font-bold text-[#B88E3E] hover:underline gap-1">
+                    Floor Details <ChevronRight className="w-3.5 h-3.5" />
+                  </Link>
+                </div>
               </div>
             </div>
 
-            {/* Capacity Banner */}
-            <div className="p-8 rounded-3xl bg-gradient-to-r from-[#2A1E17] via-[#3D2C22] to-[#2A1E17] text-[#FAF7F2] flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl border border-[#C5A059]/30">
+            {/* Combined Venue Capacity Banner */}
+            <div className="p-8 sm:p-10 rounded-3xl bg-gradient-to-r from-[#2A1E17] via-[#3D2C22] to-[#2A1E17] text-[#FAF7F2] flex flex-col md:flex-row items-center justify-between gap-6 shadow-2xl border border-[#C5A059]/30">
               <div className="space-y-2 text-center md:text-left">
                 <span className="text-xs uppercase tracking-widest text-[#C5A059] font-bold">
                   Combined Venue Capacity
                 </span>
-                <h3 className="font-serif text-2xl sm:text-3xl font-bold">
-                  Accommodating 800 – 1,000 Guests
+                <h3 className="font-serif text-2xl sm:text-4xl font-bold text-white">
+                  Approximately 800 – 1,000 Guests
                 </h3>
                 <p className="text-sm text-[#D1C4B8]">
-                  From intimate rituals to magnificent wedding galas, our multi-floor banquet handles large gatherings with ease.
+                  From grand wedding receptions to large family banquets, our multi-floor layout accommodates your entire guest list effortlessly.
                 </p>
               </div>
 
               <div className="flex gap-3 shrink-0">
                 <a
                   href="tel:+918420466636"
-                  className="px-5 py-3 rounded-full bg-[#B88E3E] text-white font-semibold text-xs uppercase tracking-wider hover:bg-[#99732F] transition-colors"
+                  className="px-6 py-3.5 rounded-full bg-[#B88E3E] text-white font-bold text-xs uppercase tracking-wider hover:bg-[#99732F] transition-colors shadow-lg"
                 >
                   Check Availability
                 </a>
@@ -217,17 +246,17 @@ export default function HomePage() {
       <div id="about" data-webild-section="AboutUsSection" data-webild-section-id="AboutUsSection-1" data-section="about">
         <section className="py-20 px-4 bg-[#F4EFE6] text-[#2A1E17]">
           <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            {/* Visual Media Card */}
+            {/* Visual Media Card with Authentic Uploaded Photo */}
             <div className="lg:col-span-5 relative">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
-                <Media
-                  src="https://storage.googleapis.com/webild/default/templates/luxury-real-estate/villa-serena-1600.webp"
-                  alt="Shamim Palace Banquet Premises"
-                  className="w-full h-[420px] object-cover"
+                <img
+                  src={authenticImage}
+                  alt="Shamim Palace Banquet Decor & Hallway"
+                  className="w-full h-[450px] object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#2A1E17]/80 via-transparent to-transparent flex items-end p-6">
+                <div className="absolute inset-0 bg-gradient-to-t from-[#2A1E17]/90 via-transparent to-transparent flex items-end p-6">
                   <div className="text-white">
-                    <p className="text-xs font-semibold uppercase tracking-wider text-[#C5A059]">
+                    <p className="text-xs font-bold uppercase tracking-wider text-[#C5A059]">
                       Proprietor & Host
                     </p>
                     <p className="font-serif text-2xl font-bold">
@@ -243,7 +272,7 @@ export default function HomePage() {
 
             {/* About Content */}
             <div className="lg:col-span-7 space-y-6">
-              <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#B88E3E]">
+              <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#B88E3E]">
                 Warm Hospitality & Tradition
               </span>
 
@@ -251,7 +280,7 @@ export default function HomePage() {
                 ABOUT SHAMIM PALACE BANQUET
               </h2>
 
-              <p className="text-base sm:text-lg text-[#4A3B32] leading-relaxed">
+              <p className="text-base sm:text-lg text-[#4A3B32] font-medium leading-relaxed bg-white/60 p-5 rounded-2xl border border-[#E8DEC8]">
                 Shamim Palace Banquet is an elegant destination for weddings, receptions and special celebrations. We offer spacious event facilities, comfortable surroundings and warm hospitality. We welcome guests and families of every religion and community.
               </p>
 
@@ -259,31 +288,31 @@ export default function HomePage() {
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-[#B88E3E] shrink-0 mt-0.5" />
                   <div>
-                    <h4 className="font-semibold text-[#2A1E17] text-sm">Inclusive Atmosphere</h4>
-                    <p className="text-xs text-[#6B5C52]">Welcoming celebrations from all religions & cultural communities.</p>
+                    <h4 className="font-bold text-[#2A1E17] text-sm">Inclusive Atmosphere</h4>
+                    <p className="text-xs text-[#6B5C52]">Welcoming guests & families of every religion and community.</p>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-[#B88E3E] shrink-0 mt-0.5" />
                   <div>
-                    <h4 className="font-semibold text-[#2A1E17] text-sm">Personal Leadership</h4>
-                    <p className="text-xs text-[#6B5C52]">Managed directly under the guidance of Md Shamim Aktar.</p>
+                    <h4 className="font-bold text-[#2A1E17] text-sm">Proprietor</h4>
+                    <p className="text-xs text-[#6B5C52]">Md Shamim Aktar</p>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-[#B88E3E] shrink-0 mt-0.5" />
                   <div>
-                    <h4 className="font-semibold text-[#2A1E17] text-sm">Prime Mominpore Location</h4>
-                    <p className="text-xs text-[#6B5C52]">Situated at 22 Hossain Shah Road, Kolkata with smooth guest accessibility.</p>
+                    <h4 className="font-bold text-[#2A1E17] text-sm">Mominpore Location</h4>
+                    <p className="text-xs text-[#6B5C52]">22 Hossain Shah Road, Mominpore, Kolkata.</p>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-[#B88E3E] shrink-0 mt-0.5" />
                   <div>
-                    <h4 className="font-semibold text-[#2A1E17] text-sm">Flexible Floor Options</h4>
+                    <h4 className="font-bold text-[#2A1E17] text-sm">Venue Floors</h4>
                     <p className="text-xs text-[#6B5C52]">Ground, 1st AC, 2nd AC & Dedicated Dining Hall.</p>
                   </div>
                 </div>
@@ -292,15 +321,15 @@ export default function HomePage() {
               <div className="pt-4 flex items-center gap-4">
                 <Link
                   to="/about"
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#2A1E17] text-[#FAF7F2] text-xs font-semibold uppercase tracking-wider hover:bg-[#B88E3E] transition-colors"
+                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#2A1E17] text-[#FAF7F2] text-xs font-bold uppercase tracking-wider hover:bg-[#B88E3E] transition-colors shadow-md"
                 >
-                  Read Full Story
+                  Read About Us
                 </Link>
                 <a
                   href="tel:+918420466636"
-                  className="inline-flex items-center gap-2 text-sm font-semibold text-[#B88E3E] hover:underline"
+                  className="inline-flex items-center gap-2 text-sm font-bold text-[#B88E3E] hover:underline"
                 >
-                  <Phone className="w-4 h-4" /> Speak with Management
+                  <Phone className="w-4 h-4" /> Call +91 84204 66636
                 </a>
               </div>
             </div>
@@ -313,39 +342,45 @@ export default function HomePage() {
         <section className="py-20 px-4 bg-[#FAF7F2] text-[#2A1E17]">
           <div className="max-w-7xl mx-auto space-y-12">
             <div className="text-center space-y-3 max-w-3xl mx-auto">
-              <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#B88E3E]">
-                World-Class Amenities
+              <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#B88E3E]">
+                Comfort & Hospitality
               </span>
               <h2 className="font-serif text-3xl sm:text-5xl font-bold">
                 PALACE FACILITIES
               </h2>
               <p className="text-base text-[#6B5C52]">
-                Everything required for an unforgettable, seamless celebration under one grand roof.
+                Providing everything necessary for a smooth, memorable celebration under one roof.
               </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              <div className="card rounded-2xl p-6 bg-white border border-[#E8DEC8] space-y-3">
-                <Award className="w-8 h-8 text-[#B88E3E]" />
-                <h3 className="font-serif text-xl font-bold">Climate Control</h3>
-                <p className="text-sm text-[#6B5C52]">
-                  High-capacity central air conditioning on the 1st and 2nd floors ensures total comfort for all guests regardless of Kolkata weather.
+              <div className="card rounded-3xl p-8 bg-white border border-[#E8DEC8] space-y-4 shadow-sm hover:shadow-lg transition-all">
+                <div className="w-12 h-12 rounded-2xl bg-[#F4EFE6] flex items-center justify-center text-[#B88E3E]">
+                  <Sparkles className="w-6 h-6" />
+                </div>
+                <h3 className="font-serif text-2xl font-bold">Central Air Conditioning</h3>
+                <p className="text-sm text-[#6B5C52] leading-relaxed">
+                  First Floor and Second Floor are equipped with high-performance air-conditioning for total comfort during events.
                 </p>
               </div>
 
-              <div className="card rounded-2xl p-6 bg-white border border-[#E8DEC8] space-y-3">
-                <Users className="w-8 h-8 text-[#B88E3E]" />
-                <h3 className="font-serif text-xl font-bold">Dedicated Dining Hall</h3>
-                <p className="text-sm text-[#6B5C52]">
-                  A clean, spacious dining floor that avoids crowding in main ceremony areas and allows smooth buffet and seated feast service.
+              <div className="card rounded-3xl p-8 bg-white border border-[#E8DEC8] space-y-4 shadow-sm hover:shadow-lg transition-all">
+                <div className="w-12 h-12 rounded-2xl bg-[#F4EFE6] flex items-center justify-center text-[#B88E3E]">
+                  <Users className="w-6 h-6" />
+                </div>
+                <h3 className="font-serif text-2xl font-bold">Dedicated Dining Hall</h3>
+                <p className="text-sm text-[#6B5C52] leading-relaxed">
+                  A separate dining space ensuring clean, organized, and uncrowded food service for all guests.
                 </p>
               </div>
 
-              <div className="card rounded-2xl p-6 bg-white border border-[#E8DEC8] space-y-3">
-                <Sparkles className="w-8 h-8 text-[#B88E3E]" />
-                <h3 className="font-serif text-xl font-bold">Stage & Mandap Setup</h3>
-                <p className="text-sm text-[#6B5C52]">
-                  High ceilings and expansive floor plans designed for lavish stage backdrops, floral mandaps, photo booths, and bridal entry aisles.
+              <div className="card rounded-3xl p-8 bg-white border border-[#E8DEC8] space-y-4 shadow-sm hover:shadow-lg transition-all">
+                <div className="w-12 h-12 rounded-2xl bg-[#F4EFE6] flex items-center justify-center text-[#B88E3E]">
+                  <Building className="w-6 h-6" />
+                </div>
+                <h3 className="font-serif text-2xl font-bold">800–1,000 Capacity</h3>
+                <p className="text-sm text-[#6B5C52] leading-relaxed">
+                  Multi-floor venue capacity ideal for large weddings, receptions, walima banquets, and family functions.
                 </p>
               </div>
             </div>
@@ -358,30 +393,30 @@ export default function HomePage() {
         <section className="py-20 px-4 bg-[#1F150E] text-[#FAF7F2]">
           <div className="max-w-7xl mx-auto space-y-12">
             <div className="text-center space-y-3 max-w-3xl mx-auto">
-              <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#C5A059]">
-                Memorable Occasions
+              <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#C5A059]">
+                Celebrations We Host
               </span>
               <h2 className="font-serif text-3xl sm:text-5xl font-bold text-white">
-                EVENTS WE HOST
+                EVENTS
               </h2>
               <p className="text-base text-[#D1C4B8]">
-                From grand wedding rituals to joyous family reunions and corporate galas.
+                We host weddings, receptions, engagements, anniversaries, birthdays, family functions and corporate events.
               </p>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {[
-                { title: "Grand Royal Weddings", desc: "Lavish decor, spacious stage setups, and multi-floor arrangements for unforgettable wedding vows." },
-                { title: "Walima & Nikah Ceremonies", desc: "Regal ambience and dedicated dining hall for sacred Nikah and grand Walima banquets." },
-                { title: "Engagement & Sangeet", desc: "Acoustically sound AC halls perfect for music, dance performances, and family celebrations." },
-                { title: "Reception Parties", desc: "Sophisticated venue layout welcoming up to 1,000 guests for grand evening receptions." },
-                { title: "Birthdays & Anniversaries", desc: "Intimate or grand milestone birthday parties and silver/golden anniversary banquets." },
-                { title: "Corporate & Cultural Banquets", desc: "Professional environment for company annual meets, award galas, and community gatherings." },
+                { title: "Weddings", desc: "Grand wedding celebrations with spacious stage setups and multi-floor arrangements." },
+                { title: "Receptions", desc: "Regal reception banquets with climate-controlled AC halls and dedicated dining space." },
+                { title: "Engagements", desc: "Sangeet and ring ceremony celebrations with audio-visual acoustics." },
+                { title: "Anniversaries", desc: "Milestone silver and golden anniversary banquets for extended family and friends." },
+                { title: "Birthdays", desc: "Joyous birthday celebrations with customized seating and festive hospitality." },
+                { title: "Family Functions & Corporate Events", desc: "Special family gatherings, walima banquets, and professional corporate meetings." },
               ].map((ev, idx) => (
-                <div key={idx} className="p-6 rounded-2xl bg-[#2A1E17] border border-[#3D2C22] space-y-3">
+                <div key={idx} className="p-6 rounded-3xl bg-[#2A1E17] border border-[#3D2C22] space-y-3 hover:border-[#C5A059]/40 transition-all">
                   <Calendar className="w-6 h-6 text-[#C5A059]" />
-                  <h3 className="font-serif text-xl font-bold text-white">{ev.title}</h3>
-                  <p className="text-sm text-[#D1C4B8]">{ev.desc}</p>
+                  <h3 className="font-serif text-2xl font-bold text-white">{ev.title}</h3>
+                  <p className="text-sm text-[#D1C4B8] leading-relaxed">{ev.desc}</p>
                 </div>
               ))}
             </div>
@@ -389,75 +424,83 @@ export default function HomePage() {
         </section>
       </div>
 
-      {/* SECTION 6: GALLERY PREVIEW */}
+      {/* SECTION 6: GALLERY SHOWCASE */}
       <div id="gallery" data-webild-section="GallerySection" data-webild-section-id="GallerySection-1" data-section="gallery">
         <section className="py-20 px-4 bg-[#FAF7F2] text-[#2A1E17]">
           <div className="max-w-7xl mx-auto space-y-12">
             <div className="text-center space-y-3 max-w-3xl mx-auto">
-              <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#B88E3E]">
-                Palace Ambiance
+              <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#B88E3E]">
+                Authentic Venue Media
               </span>
               <h2 className="font-serif text-3xl sm:text-5xl font-bold">
-                BANQUET GALLERY
+                GALLERY
               </h2>
               <p className="text-base text-[#6B5C52]">
-                Explore photos of our grand hall interiors, dining space, and event setups.
+                Explore original photographs of Shamim Palace Banquet.
               </p>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-              {[
-                { src: "https://storage.googleapis.com/webild/default/templates/luxury-real-estate/casa-del-sol-1600.webp", title: "Grand Hall View" },
-                { src: "https://storage.googleapis.com/webild/default/templates/luxury-real-estate/villa-andalucia-1600.webp", title: "Air-Conditioned AC Hall" },
-                { src: "https://storage.googleapis.com/webild/default/templates/luxury-real-estate/the-meridian-1600.webp", title: "Dedicated Dining Space" },
-                { src: "https://storage.googleapis.com/webild/default/templates/luxury-real-estate/villa-blanca-1600.webp", title: "Stage & Lighting Setup" },
-                { src: "https://storage.googleapis.com/webild/default/templates/luxury-real-estate/casa-dorada-1600.webp", title: "Welcoming Palace Lobby" },
-                { src: "https://storage.googleapis.com/webild/default/templates/luxury-real-estate/cta-bg-1600.webp", title: "Night Evening Illuminations" },
-              ].map((item, idx) => (
-                <div key={idx} className="group relative rounded-2xl overflow-hidden shadow-md border border-[#E8DEC8] h-64">
-                  <Media
-                    src={item.src}
-                    alt={item.title}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#2A1E17]/80 via-transparent to-transparent flex items-end p-4">
-                    <span className="font-serif text-lg font-bold text-white">{item.title}</span>
-                  </div>
+            <div className="max-w-4xl mx-auto">
+              <div className="group relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white h-96 sm:h-[480px]">
+                <img
+                  src={authenticImage}
+                  alt="Shamim Palace Banquet Decor & Floral Hallway"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#1F150E]/90 via-transparent to-transparent flex flex-col justify-end p-8">
+                  <span className="text-xs font-bold uppercase tracking-widest text-[#C5A059]">
+                    Shamim Palace Banquet Decor
+                  </span>
+                  <h3 className="font-serif text-2xl sm:text-3xl font-bold text-white mt-1">
+                    Grand Floral Hallway & Entrance Illuminations
+                  </h3>
+                  <p className="text-xs sm:text-sm text-[#D1C4B8] mt-2">
+                    22 Hossain Shah Road, Mominpore, Kolkata • Owner: Md Shamim Aktar
+                  </p>
                 </div>
-              ))}
+              </div>
+            </div>
+
+            <div className="text-center">
+              <Link
+                to="/gallery"
+                className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-[#B88E3E] text-white font-bold text-xs uppercase tracking-wider hover:bg-[#99732F] transition-all shadow-md"
+              >
+                View Full Palace Gallery
+              </Link>
             </div>
           </div>
         </section>
       </div>
 
-      {/* SECTION 7: CONTACT & ENQUIRY FORM */}
+      {/* SECTION 7: CONTACT, BOOKINGS & GOOGLE MAPS */}
       <div id="contact" data-webild-section="ContactSection" data-webild-section-id="ContactSection-1" data-section="contact">
         <section className="py-20 px-4 bg-[#F4EFE6] text-[#2A1E17]">
           <div className="max-w-7xl mx-auto space-y-12">
             <div className="text-center space-y-3 max-w-3xl mx-auto">
-              <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#B88E3E]">
-                Get In Touch
+              <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#B88E3E]">
+                Reservations & Enquiries
               </span>
               <h2 className="font-serif text-3xl sm:text-5xl font-bold">
-                BOOK YOUR CELEBRATION
+                CONTACT & BOOKINGS
               </h2>
               <p className="text-base text-[#6B5C52]">
-                Contact proprietor Md Shamim Aktar and our booking team for date availability, floor reservations, and enquiries.
+                Contact proprietor Md Shamim Aktar to check date availability and reserve your preferred floor space.
               </p>
             </div>
 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
               {/* Contact Info Card */}
               <div className="lg:col-span-5 space-y-6 bg-white p-8 rounded-3xl border border-[#E8DEC8] shadow-lg">
-                <h3 className="font-serif text-2xl font-bold text-[#2A1E17]">
-                  Venue & Contact Details
+                <h3 className="font-serif text-2xl font-bold text-[#2A1E17] border-b border-[#E8DEC8] pb-4">
+                  SHAMIM PALACE BANQUET
                 </h3>
 
                 <div className="space-y-4 text-sm text-[#4A3B32]">
                   <div className="flex items-start gap-3">
                     <MapPin className="w-5 h-5 text-[#B88E3E] shrink-0 mt-0.5" />
                     <div>
-                      <p className="font-semibold text-[#2A1E17]">Address:</p>
+                      <p className="font-bold text-[#2A1E17]">Exact Address:</p>
                       <p>22 Hossain Shah Road, Mominpore, Kolkata, West Bengal, India</p>
                     </div>
                   </div>
@@ -465,7 +508,7 @@ export default function HomePage() {
                   <div className="flex items-start gap-3">
                     <Phone className="w-5 h-5 text-[#B88E3E] shrink-0 mt-0.5" />
                     <div>
-                      <p className="font-semibold text-[#2A1E17]">Phone & WhatsApp:</p>
+                      <p className="font-bold text-[#2A1E17]">Phone & WhatsApp:</p>
                       <a href="tel:+918420466636" className="text-[#B88E3E] font-bold hover:underline">
                         +91 84204 66636
                       </a>
@@ -475,8 +518,8 @@ export default function HomePage() {
                   <div className="flex items-start gap-3">
                     <Mail className="w-5 h-5 text-[#B88E3E] shrink-0 mt-0.5" />
                     <div>
-                      <p className="font-semibold text-[#2A1E17]">Email:</p>
-                      <a href="mailto:shamimpalace22@gmail.com" className="text-[#B88E3E] hover:underline">
+                      <p className="font-bold text-[#2A1E17]">Email:</p>
+                      <a href="mailto:shamimpalace22@gmail.com" className="text-[#B88E3E] hover:underline font-semibold">
                         shamimpalace22@gmail.com
                       </a>
                     </div>
@@ -485,18 +528,21 @@ export default function HomePage() {
                   <div className="flex items-start gap-3">
                     <ShieldCheck className="w-5 h-5 text-[#B88E3E] shrink-0 mt-0.5" />
                     <div>
-                      <p className="font-semibold text-[#2A1E17]">Owner:</p>
-                      <p>Md Shamim Aktar</p>
+                      <p className="font-bold text-[#2A1E17]">Owner:</p>
+                      <p className="font-semibold text-[#2A1E17]">Md Shamim Aktar</p>
                     </div>
                   </div>
                 </div>
 
+                {/* Instant Buttons */}
                 <div className="pt-4 border-t border-[#E8DEC8] space-y-3">
-                  <p className="text-xs text-[#6B5C52]">Instant Enquiry Options:</p>
-                  <div className="flex flex-col sm:flex-row gap-3">
+                  <p className="text-xs font-bold text-[#6B5C52] uppercase tracking-wider">
+                    Instant Contact Buttons:
+                  </p>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     <a
                       href="tel:+918420466636"
-                      className="flex-1 flex items-center justify-center gap-2 py-3 rounded-full bg-[#B88E3E] text-white font-semibold text-xs uppercase tracking-wider hover:bg-[#99732F] transition-colors"
+                      className="flex items-center justify-center gap-2 py-3.5 rounded-full bg-[#B88E3E] text-white font-bold text-xs uppercase tracking-wider hover:bg-[#99732F] transition-colors shadow-md"
                     >
                       <Phone className="w-4 h-4" /> Call Now
                     </a>
@@ -504,7 +550,7 @@ export default function HomePage() {
                       href="https://wa.me/918420466636?text=Hello%20Shamim%20Palace%20Banquet%2C%20I%20would%20like%20to%20enquire%20about%20booking%20the%20venue."
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex-1 flex items-center justify-center gap-2 py-3 rounded-full bg-[#25D366] text-white font-semibold text-xs uppercase tracking-wider hover:bg-[#1EBE57] transition-colors"
+                      className="flex items-center justify-center gap-2 py-3.5 rounded-full bg-[#25D366] text-white font-bold text-xs uppercase tracking-wider hover:bg-[#1EBE57] transition-colors shadow-md"
                     >
                       <MessageCircle className="w-4 h-4 fill-current" /> WhatsApp
                     </a>
@@ -513,7 +559,7 @@ export default function HomePage() {
               </div>
 
               {/* Enquiry Form */}
-              <div className="lg:col-span-7 bg-white p-8 rounded-3xl border border-[#E8DEC8] shadow-lg">
+              <div className="lg:col-span-7 bg-white p-8 sm:p-10 rounded-3xl border border-[#E8DEC8] shadow-lg">
                 {formSubmitted ? (
                   <div className="py-12 text-center space-y-4">
                     <div className="w-16 h-16 rounded-full bg-[#F4EFE6] text-[#B88E3E] flex items-center justify-center mx-auto">
@@ -523,109 +569,114 @@ export default function HomePage() {
                       Enquiry Submitted Successfully!
                     </h3>
                     <p className="text-sm text-[#6B5C52] max-w-md mx-auto">
-                      Thank you, {formData.name || "Guest"}. Owner Md Shamim Aktar and the Shamim Palace Banquet team will contact you shortly regarding your {formData.eventType} event.
+                      Thank you, {formData.name || "Guest"}. Owner Md Shamim Aktar and the Shamim Palace Banquet team will contact you shortly regarding your {formData.eventType} booking request.
                     </p>
                     <button
                       onClick={() => setFormSubmitted(false)}
-                      className="px-6 py-2.5 rounded-full bg-[#B88E3E] text-white text-xs font-semibold uppercase tracking-wider"
+                      className="px-6 py-2.5 rounded-full bg-[#B88E3E] text-white text-xs font-bold uppercase tracking-wider"
                     >
-                      Send Another Enquiry
+                      Submit Another Enquiry
                     </button>
                   </div>
                 ) : (
                   <form onSubmit={handleSubmit} className="space-y-4">
                     <h3 className="font-serif text-2xl font-bold text-[#2A1E17]">
-                      Online Date Booking Enquiry
+                      Booking Enquiry Form
                     </h3>
+                    <p className="text-xs text-[#6B5C52]">
+                      Fill out your details to inquire about venue dates and reservations.
+                    </p>
 
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
                       <div>
-                        <label className="block text-xs font-semibold text-[#2A1E17] mb-1">Your Full Name *</label>
+                        <label className="block text-xs font-bold text-[#2A1E17] mb-1">Customer Name *</label>
                         <input
                           type="text"
                           required
-                          placeholder="e.g. Rahul Sharma"
+                          placeholder="Your Name"
                           value={formData.name}
                           onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                          className="w-full px-4 py-2.5 rounded-lg border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E]"
+                          className="w-full px-4 py-2.5 rounded-xl border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E]"
                         />
                       </div>
 
                       <div>
-                        <label className="block text-xs font-semibold text-[#2A1E17] mb-1">Phone Number *</label>
+                        <label className="block text-xs font-bold text-[#2A1E17] mb-1">Phone Number *</label>
                         <input
                           type="tel"
                           required
-                          placeholder="+91 Mobile number"
+                          placeholder="+91 Mobile Number"
                           value={formData.phone}
                           onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                          className="w-full px-4 py-2.5 rounded-lg border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E]"
+                          className="w-full px-4 py-2.5 rounded-xl border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E]"
                         />
                       </div>
                     </div>
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       <div>
-                        <label className="block text-xs font-semibold text-[#2A1E17] mb-1">Email Address</label>
-                        <input
-                          type="email"
-                          placeholder="yourname@gmail.com"
-                          value={formData.email}
-                          onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                          className="w-full px-4 py-2.5 rounded-lg border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E]"
-                        />
-                      </div>
-
-                      <div>
-                        <label className="block text-xs font-semibold text-[#2A1E17] mb-1">Event Type *</label>
+                        <label className="block text-xs font-bold text-[#2A1E17] mb-1">Event Type *</label>
                         <select
                           value={formData.eventType}
                           onChange={(e) => setFormData({ ...formData, eventType: e.target.value })}
-                          className="w-full px-4 py-2.5 rounded-lg border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E] bg-white"
+                          className="w-full px-4 py-2.5 rounded-xl border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E] bg-white"
                         >
-                          <option value="Wedding">Wedding Rituals & Reception</option>
-                          <option value="Walima">Walima & Nikah Ceremony</option>
-                          <option value="Sangeet">Sangeet / Engagement</option>
-                          <option value="Birthday">Birthday / Anniversary</option>
-                          <option value="Corporate">Corporate / Social Gala</option>
-                          <option value="Other">Other Celebration</option>
+                          <option value="Wedding">Wedding</option>
+                          <option value="Reception">Reception</option>
+                          <option value="Engagement">Engagement / Sangeet</option>
+                          <option value="Anniversary">Anniversary</option>
+                          <option value="Birthday">Birthday</option>
+                          <option value="Family Function">Family Function</option>
+                          <option value="Corporate Event">Corporate Event</option>
                         </select>
+                      </div>
+
+                      <div>
+                        <label className="block text-xs font-bold text-[#2A1E17] mb-1">Event Date *</label>
+                        <input
+                          type="date"
+                          required
+                          value={formData.eventDate}
+                          onChange={(e) => setFormData({ ...formData, eventDate: e.target.value })}
+                          className="w-full px-4 py-2.5 rounded-xl border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E]"
+                        />
                       </div>
                     </div>
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       <div>
-                        <label className="block text-xs font-semibold text-[#2A1E17] mb-1">Event Date</label>
-                        <input
-                          type="date"
-                          value={formData.eventDate}
-                          onChange={(e) => setFormData({ ...formData, eventDate: e.target.value })}
-                          className="w-full px-4 py-2.5 rounded-lg border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E]"
-                        />
-                      </div>
-
-                      <div>
-                        <label className="block text-xs font-semibold text-[#2A1E17] mb-1">Expected Guests</label>
+                        <label className="block text-xs font-bold text-[#2A1E17] mb-1">Guest Count *</label>
                         <select
                           value={formData.guestCount}
                           onChange={(e) => setFormData({ ...formData, guestCount: e.target.value })}
-                          className="w-full px-4 py-2.5 rounded-lg border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E] bg-white"
+                          className="w-full px-4 py-2.5 rounded-xl border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E] bg-white"
                         >
                           <option value="200-500">200 – 500 Guests</option>
                           <option value="500-800">500 – 800 Guests</option>
-                          <option value="800-1000">800 – 1,000 Guests (Full Palace)</option>
+                          <option value="800-1000">800 – 1,000 Guests</option>
                         </select>
+                      </div>
+
+                      <div>
+                        <label className="block text-xs font-bold text-[#2A1E17] mb-1">Email Address (Optional)</label>
+                        <input
+                          type="email"
+                          placeholder="your.email@gmail.com"
+                          value={formData.email}
+                          onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                          className="w-full px-4 py-2.5 rounded-xl border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E]"
+                        />
                       </div>
                     </div>
 
                     <div>
-                      <label className="block text-xs font-semibold text-[#2A1E17] mb-1">Your Message / Special Requests</label>
+                      <label className="block text-xs font-bold text-[#2A1E17] mb-1">Message / Requirements</label>
                       <textarea
                         rows={3}
-                        placeholder="Tell us about floor requirements, dining preferences..."
+                        placeholder="Additional details regarding floor preferences or dining arrangements..."
                         value={formData.message}
                         onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                        className="w-full px-4 py-2.5 rounded-lg border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E]"
+                        className="w-full px-4 py-2.5 rounded-xl border border-[#E8DEC8] text-sm focus:outline-none focus:ring-2 focus:ring-[#B88E3E]"
                       />
                     </div>
 
@@ -637,6 +688,32 @@ export default function HomePage() {
                     </button>
                   </form>
                 )}
+              </div>
+            </div>
+
+            {/* Google Maps Section */}
+            <div className="pt-8 space-y-6">
+              <div className="text-center space-y-2">
+                <span className="text-xs font-bold uppercase tracking-widest text-[#B88E3E]">
+                  Find Our Location
+                </span>
+                <h3 className="font-serif text-3xl font-bold text-[#2A1E17]">
+                  GOOGLE MAPS & DIRECTIONS
+                </h3>
+                <p className="text-sm text-[#6B5C52]">
+                  22 Hossain Shah Road, Mominpore, Kolkata, West Bengal, India
+                </p>
+              </div>
+
+              <div className="rounded-3xl overflow-hidden shadow-xl border-4 border-white h-96 w-full">
+                <iframe
+                  title="Shamim Palace Banquet Location Map"
+                  src="https://maps.google.com/maps?q=22%20Hossain%20Shah%20Road,%20Mominpore,%20Kolkata,%20West%20Bengal,%20India&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                  className="w-full h-full border-0"
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                />
               </div>
             </div>
           </div>
