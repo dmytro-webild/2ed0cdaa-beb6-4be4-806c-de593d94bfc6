@@ -1,8 +1,7 @@
 import { Phone, MessageCircle } from "lucide-react";
+import { AUTHENTIC_IMAGES } from "@/utils/authenticMedia";
 
 export default function VenuePage() {
-  const authenticImage = "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795877582237-bomk2m9t.jpg";
-
   return (
     <div className="bg-[#FAF7F2] text-[#2A1E17] py-16 px-4">
       <div className="max-w-7xl mx-auto space-y-16">
@@ -25,7 +24,7 @@ export default function VenuePage() {
           <div className="card rounded-3xl overflow-hidden bg-white border border-[#E8DEC8] grid grid-cols-1 lg:grid-cols-12 shadow-xl">
             <div className="lg:col-span-5 relative h-72 lg:h-auto">
               <img
-                src={authenticImage}
+                src={AUTHENTIC_IMAGES[0].src}
                 alt="Ground Floor Banquet Entrance & Decor"
                 className="w-full h-full object-cover"
               />
@@ -70,9 +69,9 @@ export default function VenuePage() {
             </div>
             <div className="lg:col-span-5 relative h-72 lg:h-auto lg:order-2 order-1">
               <img
-                src={authenticImage}
+                src={AUTHENTIC_IMAGES[1].src}
                 alt="First Floor AC Banquet Hall"
-                className="w-full h-full object-cover filter brightness-95"
+                className="w-full h-full object-cover"
               />
             </div>
           </div>
@@ -81,9 +80,9 @@ export default function VenuePage() {
           <div className="card rounded-3xl overflow-hidden bg-white border border-[#E8DEC8] grid grid-cols-1 lg:grid-cols-12 shadow-xl">
             <div className="lg:col-span-5 relative h-72 lg:h-auto">
               <img
-                src={authenticImage}
+                src={AUTHENTIC_IMAGES[2].src}
                 alt="Second Floor AC Banquet Hall"
-                className="w-full h-full object-cover filter brightness-90"
+                className="w-full h-full object-cover"
               />
             </div>
             <div className="lg:col-span-7 p-8 sm:p-12 space-y-4">
@@ -126,7 +125,7 @@ export default function VenuePage() {
                   Call +91 84204 66636
                 </a>
                 <a
-                  href="https://wa.me/918420466636?text=Hello%20Shamim%20Palace%20Banquet..."
+                  href="https://wa.me/918420466636?text=Hello%20Shamim%20Palace%20Banquet%2C%20I%20would%20like%20to%20enquire%20about%20booking%20the%20venue."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-6 py-3.5 rounded-full bg-[#25D366] text-white font-bold text-xs uppercase tracking-wider hover:bg-[#1EBE57] transition-colors shadow-lg"
@@ -138,9 +137,9 @@ export default function VenuePage() {
             </div>
             <div className="lg:col-span-5 relative h-72 lg:h-auto">
               <img
-                src={authenticImage}
+                src={AUTHENTIC_IMAGES[3].src}
                 alt="Dedicated Dining Hall Setup"
-                className="w-full h-full object-cover opacity-90"
+                className="w-full h-full object-cover"
               />
             </div>
           </div>
