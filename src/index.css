@@ -4,15 +4,15 @@
 @import "./styles/masks.css";
 
 :root {
-  --primary-cta: #1a1a1a;
-  --primary-cta-text: #faf8f5;
-  --secondary-cta: #f0ece6;
-  --secondary-cta-text: #1a1a1a;
-  --background-accent: #f0ece6;
+  --primary-cta: #B88E3E;
+  --primary-cta-text: #ffffff;
+  --secondary-cta: #F4EFE6;
+  --secondary-cta-text: #2C1E16;
+  --background-accent: #F4EFE6;
 
-  --background: #faf8f5;
-  --foreground: #1a1a1a;
-  --card: #ffffff;
+  --background: #FAF7F2;
+  --foreground: #2C1E16;
+  --card: #FFFFFF;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -20,14 +20,14 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: oklch(0.97 0 89.88);
-  --muted-foreground: oklch(0.2178 0 89.88);
-  --accent: #c9a96e;
-  --accent-foreground: oklch(0.2178 0 89.88);
+  --muted: #F3EDE2;
+  --muted-foreground: #786558;
+  --accent: #C5A059;
+  --accent-foreground: #ffffff;
   --destructive: #ef4444;
   --destructive-foreground: #ffffff;
-  --border: oklch(0.8884 0.004 79.69);
-  --input: oklch(0.8884 0.004 79.69);
+  --border: #E8DEC8;
+  --input: #E8DEC8;
   --ring: var(--primary-cta);
   --radius: 0.75rem;
 
@@ -55,7 +55,7 @@
   --color-ring: var(--ring);
 
   --font-sans: "Inter Tight", sans-serif;
-  --font-serif: "Argon", sans-serif;
+  --font-serif: "Cormorant Garamond", "Playfair Display", Georgia, serif;
   --font-tight: "Inter Tight", sans-serif;
   --font-mono: monospace;
 
@@ -100,7 +100,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: "Argon", sans-serif;
+  font-family: "Cormorant Garamond", "Playfair Display", Georgia, serif;
 }
 
 .card {
