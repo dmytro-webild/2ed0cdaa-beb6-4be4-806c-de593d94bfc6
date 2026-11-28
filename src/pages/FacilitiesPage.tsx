@@ -1,5 +1,4 @@
 import { Award, Users, Sparkles, ShieldCheck, Heart, Building, Phone } from "lucide-react";
-import { AUTHENTIC_IMAGES } from "@/utils/authenticMedia";
 
 export default function FacilitiesPage() {
   const facilitiesList = [
@@ -50,7 +49,6 @@ export default function FacilitiesPage() {
           </p>
         </div>
 
-        {/* Facilities Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {facilitiesList.map((item, idx) => {
             const Icon = item.icon;
@@ -67,29 +65,6 @@ export default function FacilitiesPage() {
               </div>
             );
           })}
-        </div>
-
-        {/* Venue Facilities Gallery */}
-        <div className="space-y-6 pt-8 border-t border-[#E8DEC8]">
-          <div className="text-center space-y-2 max-w-2xl mx-auto">
-            <span className="text-xs font-bold uppercase tracking-widest text-[#B88E3E]">
-              Authentic Venue Photos
-            </span>
-            <h2 className="font-serif text-3xl font-bold">
-              EXPLORE OUR SPACES
-            </h2>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
-            <div className="rounded-3xl overflow-hidden shadow-lg border border-[#E8DEC8] h-64">
-              <img src={AUTHENTIC_IMAGES[1].src} alt={AUTHENTIC_IMAGES[1].title} className="w-full h-full object-cover" />
-            </div>
-            <div className="rounded-3xl overflow-hidden shadow-lg border border-[#E8DEC8] h-64">
-              <img src={AUTHENTIC_IMAGES[3].src} alt={AUTHENTIC_IMAGES[3].title} className="w-full h-full object-cover" />
-            </div>
-            <div className="rounded-3xl overflow-hidden shadow-lg border border-[#E8DEC8] h-64">
-              <img src={AUTHENTIC_IMAGES[0].src} alt={AUTHENTIC_IMAGES[0].title} className="w-full h-full object-cover" />
-            </div>
-          </div>
         </div>
 
         {/* Call to Action Banner */}
